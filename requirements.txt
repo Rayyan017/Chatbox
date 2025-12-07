@@ -1,0 +1,2 @@
+streamlit>=1.25
+google-generative-ai>=0.2.0  # optional; omit if you don't plan to use Gemini
